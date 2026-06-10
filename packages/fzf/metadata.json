@@ -1,0 +1,8 @@
+{
+  "name": "fzf",
+  "version": "1.0.0",
+  "description": "Command-line fuzzy finder",
+  "dependencies": [],
+  "pacman_dependencies": ["fzf"],
+  "sha256": ""
+}

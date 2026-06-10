@@ -1,0 +1,8 @@
+{
+  "name": "lynx",
+  "version": "1.0.0",
+  "description": "Text web browser",
+  "dependencies": [],
+  "pacman_dependencies": ["lynx"],
+  "sha256": ""
+}

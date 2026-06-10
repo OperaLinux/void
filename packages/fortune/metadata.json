@@ -1,0 +1,8 @@
+{
+  "name": "fortune",
+  "version": "1.0.0",
+  "description": "Fortune cookie quotes",
+  "dependencies": [],
+  "pacman_dependencies": ["fortune-mod"],
+  "sha256": ""
+}

@@ -1,0 +1,8 @@
+{
+  "name": "cava",
+  "version": "1.0.0",
+  "description": "Console audio visualizer",
+  "dependencies": [],
+  "pacman_dependencies": ["cava"],
+  "sha256": ""
+}

@@ -1,0 +1,8 @@
+{
+  "name": "neofetch",
+  "version": "1.0.0",
+  "description": "System info display package using fastfetch compatibility",
+  "dependencies": [],
+  "pacman_dependencies": ["fastfetch"],
+  "sha256": ""
+}

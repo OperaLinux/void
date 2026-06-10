@@ -1,0 +1,8 @@
+{
+  "name": "git-extras",
+  "version": "1.0.0",
+  "description": "Extra Git subcommands",
+  "dependencies": [],
+  "pacman_dependencies": ["git-extras"],
+  "sha256": ""
+}

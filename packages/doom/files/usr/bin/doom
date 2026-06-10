@@ -1,0 +1,36 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+wad=""
+for candidate in \
+    "${DOOMWAD:-}" \
+    "/usr/share/games/doom/doom1.wad" \
+    "/usr/share/games/doom/freedoom.wad" \
+    "/usr/share/games/doom/freedoom1.wad" \
+    "/usr/share/doom/freedoom1.wad" \
+    "/usr/share/games/freedoom/freedoom1.wad"; do
+    if [[ -n "$candidate" && -f "$candidate" ]]; then
+        wad="$candidate"
+        break
+    fi
+done
+
+engine=""
+for candidate in crispy-doom chocolate-doom; do
+    if command -v "$candidate" >/dev/null 2>&1; then
+        engine="$candidate"
+        break
+    fi
+done
+
+[[ -n "$engine" ]] || {
+    printf 'Install crispy-doom or chocolate-doom to run Doom.\n' >&2
+    exit 1
+}
+
+[[ -n "$wad" ]] || {
+    printf 'No WAD found. Put freedoom.wad, freedoom1.wad, or doom1.wad in /usr/share/games/doom.\n' >&2
+    exit 1
+}
+
+exec "$engine" -iwad "$wad" "$@"

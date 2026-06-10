@@ -1,0 +1,8 @@
+{
+  "name": "toilet",
+  "version": "1.0.0",
+  "description": "Colorful ASCII art text renderer",
+  "dependencies": [],
+  "pacman_dependencies": ["toilet"],
+  "sha256": ""
+}

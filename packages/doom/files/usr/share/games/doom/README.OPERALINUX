@@ -1,0 +1,9 @@
+OperaLinux does not include commercial Doom WAD files.
+
+Supported WAD names in this directory:
+
+- freedoom.wad
+- freedoom1.wad
+- doom1.wad
+
+The doom launcher also checks common Freedoom package locations.

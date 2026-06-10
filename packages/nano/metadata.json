@@ -1,0 +1,8 @@
+{
+  "name": "nano",
+  "version": "1.0.0",
+  "description": "Small terminal text editor",
+  "dependencies": [],
+  "pacman_dependencies": ["nano"],
+  "sha256": ""
+}

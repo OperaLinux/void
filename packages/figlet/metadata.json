@@ -1,0 +1,8 @@
+{
+  "name": "figlet",
+  "version": "1.0.0",
+  "description": "ASCII art text renderer",
+  "dependencies": [],
+  "pacman_dependencies": ["figlet"],
+  "sha256": ""
+}

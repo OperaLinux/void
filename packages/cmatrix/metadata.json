@@ -1,0 +1,8 @@
+{
+  "name": "cmatrix",
+  "version": "1.0.0",
+  "description": "Terminal matrix animation",
+  "dependencies": [],
+  "pacman_dependencies": ["cmatrix"],
+  "sha256": ""
+}

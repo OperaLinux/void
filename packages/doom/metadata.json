@@ -1,0 +1,8 @@
+{
+  "name": "doom",
+  "version": "1.0.0",
+  "description": "Doom launcher for Crispy Doom or Chocolate Doom with Freedoom/user WAD support",
+  "dependencies": [],
+  "pacman_dependencies": ["crispy-doom", "freedoom"],
+  "sha256": ""
+}

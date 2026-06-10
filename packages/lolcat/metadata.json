@@ -1,0 +1,8 @@
+{
+  "name": "lolcat",
+  "version": "1.0.0",
+  "description": "Rainbow text filter",
+  "dependencies": [],
+  "pacman_dependencies": ["lolcat"],
+  "sha256": ""
+}

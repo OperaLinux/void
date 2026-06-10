@@ -1,0 +1,8 @@
+{
+  "name": "cowsay",
+  "version": "1.0.0",
+  "description": "Classic terminal message renderer",
+  "dependencies": [],
+  "pacman_dependencies": ["cowsay"],
+  "sha256": ""
+}

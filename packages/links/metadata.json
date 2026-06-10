@@ -1,0 +1,8 @@
+{
+  "name": "links",
+  "version": "1.0.0",
+  "description": "Text and graphics web browser",
+  "dependencies": [],
+  "pacman_dependencies": ["links"],
+  "sha256": ""
+}

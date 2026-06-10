@@ -1,0 +1,8 @@
+{
+  "name": "btop",
+  "version": "1.0.0",
+  "description": "Resource monitor",
+  "dependencies": [],
+  "pacman_dependencies": ["btop"],
+  "sha256": ""
+}

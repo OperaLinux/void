@@ -1,0 +1,8 @@
+{
+  "name": "htop",
+  "version": "1.0.0",
+  "description": "Interactive process viewer",
+  "dependencies": [],
+  "pacman_dependencies": ["htop"],
+  "sha256": ""
+}

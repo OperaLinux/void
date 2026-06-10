@@ -1,0 +1,8 @@
+{
+  "name": "ncdu",
+  "version": "1.0.0",
+  "description": "Disk usage analyzer",
+  "dependencies": [],
+  "pacman_dependencies": ["ncdu"],
+  "sha256": ""
+}

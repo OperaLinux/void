@@ -1,0 +1,8 @@
+{
+  "name": "pipes.sh",
+  "version": "1.0.0",
+  "description": "Lightweight terminal pipes animation",
+  "dependencies": [],
+  "pacman_dependencies": [],
+  "sha256": ""
+}

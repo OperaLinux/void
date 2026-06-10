@@ -1,0 +1,8 @@
+{
+  "name": "ranger",
+  "version": "1.0.0",
+  "description": "Console file manager",
+  "dependencies": [],
+  "pacman_dependencies": ["ranger"],
+  "sha256": ""
+}
