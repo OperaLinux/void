@@ -1,0 +1,8 @@
+{
+  "name": "crispy-doom",
+  "version": "1.0.0",
+  "description": "Violin dependency package that installs the Crispy Doom engine from pacman or AUR",
+  "dependencies": [],
+  "pacman_dependencies": [],
+  "sha256": ""
+}

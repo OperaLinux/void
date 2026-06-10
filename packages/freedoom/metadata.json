@@ -1,0 +1,8 @@
+{
+  "name": "freedoom",
+  "version": "1.0.0",
+  "description": "Violin dependency package that installs free Doom IWAD data from pacman or AUR",
+  "dependencies": [],
+  "pacman_dependencies": [],
+  "sha256": ""
+}

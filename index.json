@@ -1,14 +1,16 @@
 {
   "name": "OperaLinux Violin Repository",
-  "generated_at": "2026-06-10T00:00:00Z",
+  "generated_at": "2026-06-10T07:16:09Z",
   "packages": [
     {
       "name": "btop",
       "version": "1.0.0",
       "description": "Resource monitor",
       "dependencies": [],
-      "pacman_dependencies": ["btop"],
-      "sha256": "161dbe1f423db86cb8e5238af8cf72e95c7c9d958a58581680abda269175746e",
+      "pacman_dependencies": [
+        "btop"
+      ],
+      "sha256": "483c3205a2162aabe5622f80d37ae44a0bdaba42e5740f66c185af0e8ebba239",
       "url": "packages/btop/btop-1.0.0.tar.zst"
     },
     {
@@ -16,8 +18,10 @@
       "version": "1.0.0",
       "description": "Console audio visualizer",
       "dependencies": [],
-      "pacman_dependencies": ["cava"],
-      "sha256": "6ee89f364a117bd5b0ec619e666445290f5d5d2125eb5500c3eb94a05e6bf8f6",
+      "pacman_dependencies": [
+        "cava"
+      ],
+      "sha256": "40fbce741a8d9af4e5c8efd56e34894cec66e016f8d09a77c71acc443492d6be",
       "url": "packages/cava/cava-1.0.0.tar.zst"
     },
     {
@@ -25,8 +29,10 @@
       "version": "1.0.0",
       "description": "Terminal matrix animation",
       "dependencies": [],
-      "pacman_dependencies": ["cmatrix"],
-      "sha256": "183b46b3e964427342daa453597d9befa8653b053306ab826e454390d33245c8",
+      "pacman_dependencies": [
+        "cmatrix"
+      ],
+      "sha256": "e01ce324f5aa364f0a937e0f0bb49094ade99c8a0203341724a2362fa569e827",
       "url": "packages/cmatrix/cmatrix-1.0.0.tar.zst"
     },
     {
@@ -34,17 +40,31 @@
       "version": "1.0.0",
       "description": "Classic terminal message renderer",
       "dependencies": [],
-      "pacman_dependencies": ["cowsay"],
-      "sha256": "31da48ba79e35fbfa83eee6cbd7c3905ecdfab12ddf1eff81c683c448bcdce05",
+      "pacman_dependencies": [
+        "cowsay"
+      ],
+      "sha256": "5ac398a801112426eb87c27d9ce0f2e5bd5e1208f9c0549ab0430c455206b095",
       "url": "packages/cowsay/cowsay-1.0.0.tar.zst"
+    },
+    {
+      "name": "crispy-doom",
+      "version": "1.0.0",
+      "description": "Violin dependency package that installs the Crispy Doom engine from pacman or AUR",
+      "dependencies": [],
+      "pacman_dependencies": [],
+      "sha256": "a3154849629c61be763b262b5e92889980296ea42bce1bb50b0da7c1828ba983",
+      "url": "packages/crispy-doom/crispy-doom-1.0.0.tar.zst"
     },
     {
       "name": "doom",
       "version": "1.0.0",
       "description": "Doom launcher for Crispy Doom or Chocolate Doom with Freedoom/user WAD support",
-      "dependencies": [],
-      "pacman_dependencies": ["crispy-doom", "freedoom"],
-      "sha256": "2481439dedb5726696036bc52767cdb14b3d2109a082acb51a6f0d358c6ed104",
+      "dependencies": [
+        "crispy-doom",
+        "freedoom"
+      ],
+      "pacman_dependencies": [],
+      "sha256": "e7e4543b1824580838e3ded0c629b710c62b55cfc8e4100733ae59b19b969634",
       "url": "packages/doom/doom-1.0.0.tar.zst"
     },
     {
@@ -52,8 +72,10 @@
       "version": "1.0.0",
       "description": "ASCII art text renderer",
       "dependencies": [],
-      "pacman_dependencies": ["figlet"],
-      "sha256": "f3b269f7a9ae0c54208f926093256e85f73cfd7fd118ddb1ff6be0a338380afc",
+      "pacman_dependencies": [
+        "figlet"
+      ],
+      "sha256": "e42b097e7f02b8fdd537a12e0e768baba691d43ec5a6c97a6e54f43837a589f5",
       "url": "packages/figlet/figlet-1.0.0.tar.zst"
     },
     {
@@ -61,17 +83,30 @@
       "version": "1.0.0",
       "description": "Fortune cookie quotes",
       "dependencies": [],
-      "pacman_dependencies": ["fortune-mod"],
-      "sha256": "d6191047c69fae4438bf6cf96e5565f5bbadb6c45b2d64293f55821b9ce41f87",
+      "pacman_dependencies": [
+        "fortune-mod"
+      ],
+      "sha256": "d99266cc8d7d3b946b3b7e89a09b387fcdaad0fa50a24c96f158358e2ec7e037",
       "url": "packages/fortune/fortune-1.0.0.tar.zst"
+    },
+    {
+      "name": "freedoom",
+      "version": "1.0.0",
+      "description": "Violin dependency package that installs free Doom IWAD data from pacman or AUR",
+      "dependencies": [],
+      "pacman_dependencies": [],
+      "sha256": "c9c9b8bedd5b068edb4e80be5a007714bd6658f72f8960d15425354b2f381bdb",
+      "url": "packages/freedoom/freedoom-1.0.0.tar.zst"
     },
     {
       "name": "fzf",
       "version": "1.0.0",
       "description": "Command-line fuzzy finder",
       "dependencies": [],
-      "pacman_dependencies": ["fzf"],
-      "sha256": "2cba021c4a0ff09fe1d6bfae75f3571496c2769b38bcb34ffe100ec6195f26d2",
+      "pacman_dependencies": [
+        "fzf"
+      ],
+      "sha256": "2372c5e11fd0bf1e6d1105506819a699c7b29e6513f82c8d4f20f71aef3e4f9d",
       "url": "packages/fzf/fzf-1.0.0.tar.zst"
     },
     {
@@ -79,8 +114,10 @@
       "version": "1.0.0",
       "description": "Extra Git subcommands",
       "dependencies": [],
-      "pacman_dependencies": ["git-extras"],
-      "sha256": "198f509aaa1839d220ae6586ec55aafc0313da3666eaf30b99a59e08f07f4a70",
+      "pacman_dependencies": [
+        "git-extras"
+      ],
+      "sha256": "cb239a86cf5be26504fa4e22f1025d3592bc4f27c701fd2547cd848881614483",
       "url": "packages/git-extras/git-extras-1.0.0.tar.zst"
     },
     {
@@ -88,8 +125,10 @@
       "version": "1.0.0",
       "description": "Interactive process viewer",
       "dependencies": [],
-      "pacman_dependencies": ["htop"],
-      "sha256": "decffd5cc2b07bf480ae3ecd9656f6c3758e7868d7c4f30ebe29dfc065827cc7",
+      "pacman_dependencies": [
+        "htop"
+      ],
+      "sha256": "69cf3e08965d183bb1c96833080d8887311d523e958d7517d26d5ab74af1f4b0",
       "url": "packages/htop/htop-1.0.0.tar.zst"
     },
     {
@@ -97,8 +136,10 @@
       "version": "1.0.0",
       "description": "Text and graphics web browser",
       "dependencies": [],
-      "pacman_dependencies": ["links"],
-      "sha256": "60011e252902ae833925f6f3a5ac42026d1b887943ca053e38c8749cacb49d08",
+      "pacman_dependencies": [
+        "links"
+      ],
+      "sha256": "d2b084ce0ac6c7ef5ce37e48b2516501a0f2ce0023314965d96ae68a7155d21a",
       "url": "packages/links/links-1.0.0.tar.zst"
     },
     {
@@ -106,8 +147,10 @@
       "version": "1.0.0",
       "description": "Rainbow text filter",
       "dependencies": [],
-      "pacman_dependencies": ["lolcat"],
-      "sha256": "0df0781be1772c13a1e66a8ba1b24783e5b47bdadc67e591dd92a7e5e86318f1",
+      "pacman_dependencies": [
+        "lolcat"
+      ],
+      "sha256": "ad8156d93230f61e9475405aa99bf374e845831f026e7380d8cb6afbe37c318f",
       "url": "packages/lolcat/lolcat-1.0.0.tar.zst"
     },
     {
@@ -115,8 +158,10 @@
       "version": "1.0.0",
       "description": "Text web browser",
       "dependencies": [],
-      "pacman_dependencies": ["lynx"],
-      "sha256": "a49f26a2630e5c382df41acf3aa4dc0d648d3d1a59771ffabaf36aed2342b4b9",
+      "pacman_dependencies": [
+        "lynx"
+      ],
+      "sha256": "681056d73dc42e519097b7da7a50b949f0fe56f9ab3506c7b13901550ff82fd7",
       "url": "packages/lynx/lynx-1.0.0.tar.zst"
     },
     {
@@ -124,8 +169,10 @@
       "version": "1.0.0",
       "description": "Modern terminal editor",
       "dependencies": [],
-      "pacman_dependencies": ["micro"],
-      "sha256": "0423554b502c054a7a413b7388c0db8e6c2f16cc191c76cdc2978e0c89e674c3",
+      "pacman_dependencies": [
+        "micro"
+      ],
+      "sha256": "90bac67eae5a589687280902cd0bcc1baaedcab88c16fa2331aaab77ef048285",
       "url": "packages/micro/micro-1.0.0.tar.zst"
     },
     {
@@ -133,8 +180,10 @@
       "version": "1.0.0",
       "description": "Small terminal text editor",
       "dependencies": [],
-      "pacman_dependencies": ["nano"],
-      "sha256": "bdf5c040c324e4ea64ed0683f4891aa7c9645f2ddc310493a88694ca21bb6f07",
+      "pacman_dependencies": [
+        "nano"
+      ],
+      "sha256": "03b3ce704f62f90f927f195c3cb1006e9dd7ac2ff0938aa48cbdc237d10525d8",
       "url": "packages/nano/nano-1.0.0.tar.zst"
     },
     {
@@ -142,8 +191,10 @@
       "version": "1.0.0",
       "description": "Disk usage analyzer",
       "dependencies": [],
-      "pacman_dependencies": ["ncdu"],
-      "sha256": "7771ead71e3c7dd9372b0d1bc1dfc3b325beccfe299da29d17736c4cf407a5d2",
+      "pacman_dependencies": [
+        "ncdu"
+      ],
+      "sha256": "8bccdc64e80c29ceb543c2b6086ae542e1d53e61e0a48eb92d97bcaa06c0e1a6",
       "url": "packages/ncdu/ncdu-1.0.0.tar.zst"
     },
     {
@@ -151,8 +202,10 @@
       "version": "1.0.0",
       "description": "System info display package using fastfetch compatibility",
       "dependencies": [],
-      "pacman_dependencies": ["fastfetch"],
-      "sha256": "e098ac2e09a00efbbd2cb60a9cd2fd4fc2cc7cd9ca18692c7b9d07e56adc73aa",
+      "pacman_dependencies": [
+        "fastfetch"
+      ],
+      "sha256": "fcf36cd88d75469c54ffddc09eed8cd73cf81fea515fe5bbd73e750f7ba04abc",
       "url": "packages/neofetch/neofetch-1.0.0.tar.zst"
     },
     {
@@ -161,7 +214,7 @@
       "description": "Lightweight terminal pipes animation",
       "dependencies": [],
       "pacman_dependencies": [],
-      "sha256": "005f76dbb53d231d920093bcda88960168aa5666a36276a16cf1d280fbfd37b4",
+      "sha256": "20db605caffef0a474f7e3fde3b31d5b0749323fbc9125d7a4eeae89759e7a63",
       "url": "packages/pipes.sh/pipes.sh-1.0.0.tar.zst"
     },
     {
@@ -169,8 +222,10 @@
       "version": "1.0.0",
       "description": "Console file manager",
       "dependencies": [],
-      "pacman_dependencies": ["ranger"],
-      "sha256": "0e562659c4a592212a03b90ab6b923129f2eac0a097eda414484413b8381f5cf",
+      "pacman_dependencies": [
+        "ranger"
+      ],
+      "sha256": "8ce722e4f427cbaa31e25373f000bceadf27effa34003fede1e0ced150ed4841",
       "url": "packages/ranger/ranger-1.0.0.tar.zst"
     },
     {
@@ -178,8 +233,10 @@
       "version": "1.0.0",
       "description": "Colorful ASCII art text renderer",
       "dependencies": [],
-      "pacman_dependencies": ["toilet"],
-      "sha256": "c7042f14e2f22a7f263cc93cfce0314885472139ddae6059ab10848807c82416",
+      "pacman_dependencies": [
+        "toilet"
+      ],
+      "sha256": "5d24d08e890e0829a20957b5d275f3c3f8c93f5acbff47261a2155f6d80b601e",
       "url": "packages/toilet/toilet-1.0.0.tar.zst"
     }
   ]

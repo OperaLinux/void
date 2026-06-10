@@ -34,7 +34,6 @@ fi
 
 entries_file="$(mktemp)"
 trap 'rm -f "$entries_file"' EXIT
-: > "$entries_file"
 
 for dir in "${package_dirs[@]}"; do
     metadata="${dir}/metadata.json"
@@ -53,11 +52,28 @@ for dir in "${package_dirs[@]}"; do
     tar --zstd -C "$tmp" -cpf "$archive" .
     rm -rf "$tmp"
 
+    printf 'Built %s\n' "$archive"
+done
+
+all_package_dirs=()
+while IFS= read -r dir; do
+    all_package_dirs+=("$dir")
+done < <(find "$PACKAGES_DIR" -mindepth 1 -maxdepth 1 -type d | sort)
+
+: > "$entries_file"
+for dir in "${all_package_dirs[@]}"; do
+    metadata="${dir}/metadata.json"
+    name="$(jq -r '.name' "$metadata")"
+    version="$(jq -r '.version' "$metadata")"
+    archive="${dir}/${name}-${version}.tar.zst"
+    [[ -f "$archive" ]] || {
+        printf 'Missing archive for %s; run ./build-pkg.sh first.\n' "$name" >&2
+        exit 1
+    }
     sha="$(sha256sum "$archive" | awk '{print $1}')"
     url="packages/${name}/${name}-${version}.tar.zst"
     jq -c --arg sha "$sha" --arg url "$url" \
         '. + {sha256: $sha, url: $url}' "$metadata" >> "$entries_file"
-    printf 'Built %s\n' "$archive"
 done
 
 jq -s --arg generated_at "$(date -u '+%Y-%m-%dT%H:%M:%SZ')" \
